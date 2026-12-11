@@ -1,0 +1,8 @@
+Row,Column,Problem,Value
+486,DC,Blank DC,
+941,OrderLineID,Duplicate OrderLineID (first on row 481),L700480
+945,QtyOrdered,Negative QtyOrdered,-12
+945,QtyShipped,Shipped more than ordered,54
+946,QtyShipped,Shipped more than ordered,36
+2014,QtyShipped,QtyShipped is not a number,n/a
+2015,ShipDate,ShipDate outside the reporting window,2024-09-15
